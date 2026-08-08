@@ -1,0 +1,6 @@
+resume_15
+Tableau BI Specialist
+Summary: Tableau developer building dashboard logic, semantic objects, executive metrics, and data visualizations.
+Skills: Tableau, SQL, Power BI, Dashboards, Analytics
+Experience: 3+ years
+Education: B.Tech. in Business Intelligence

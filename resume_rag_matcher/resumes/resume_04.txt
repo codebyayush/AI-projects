@@ -1,0 +1,6 @@
+resume_04
+Data Platform Engineer
+Summary: Cloud data platform engineer with Python, SQL, ETL, and Azure analytics systems experience.
+Skills: Python, SQL, ETL, Azure, Data Warehousing
+Experience: 6+ years
+Education: M.S. in Analytics

@@ -1,0 +1,6 @@
+resume_12
+Backend Java Developer
+Summary: Backend Java developer designing APIs, integration patterns, cloud-ready services, and secure application components.
+Skills: Java, Spring Boot, APIs, REST, SQL
+Experience: 4+ years
+Education: B.Tech. in Computer Science

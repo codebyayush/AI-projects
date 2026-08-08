@@ -1,0 +1,6 @@
+resume_02
+Data Engineer
+Summary: Data engineer building Spark SQL pipelines, cloud data warehousing, Azure data services, and ETL automation.
+Skills: Python, Spark, SQL, Azure, ETL
+Experience: 4+ years
+Education: B.E. in Information Technology

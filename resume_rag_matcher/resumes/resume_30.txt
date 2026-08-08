@@ -1,0 +1,6 @@
+resume_30
+Vector Search and Prompt Engineer
+Summary: Vector search and prompt engineer building semantic indexing, LLM orchestration, retrieval pipelines, and search relevance systems.
+Skills: Python, RAG, LLM, Vector Databases, LangChain, Semantic Search
+Experience: 4+ years
+Education: M.Sc. in Intelligent Systems

@@ -1,0 +1,6 @@
+resume_16
+Analytics Developer
+Summary: Analytics developer supporting SQL data models, Python analysis notebooks, and Power BI reporting pipelines.
+Skills: SQL, Python, Power BI, Data Modeling, Dashboards
+Experience: 4+ years
+Education: B.Sc. in Data Analytics

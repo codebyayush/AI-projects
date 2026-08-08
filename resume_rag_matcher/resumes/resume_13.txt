@@ -1,0 +1,6 @@
+resume_13
+DevOps Engineer
+Summary: DevOps engineer automating CI/CD, Linux systems, container ecosystems, and cloud infrastructure operations.
+Skills: Docker, Kubernetes, CI/CD, Linux, AWS
+Experience: 5+ years
+Education: B.Tech. in Information Technology

@@ -1,0 +1,6 @@
+resume_26
+Data Visualization Engineer
+Summary: Data visualization engineer delivering Tableau, Power BI, executive dashboards, and SQL-driven insight products.
+Skills: Tableau, Power BI, SQL, Dashboards, Python
+Experience: 4+ years
+Education: B.Sc. in Data Science

@@ -1,0 +1,6 @@
+resume_20
+Cloud Data Engineer
+Summary: Data engineer focused on ETL pipelines, Python orchestration, cloud services, and Azure data platforms.
+Skills: Python, SQL, ETL, Azure, Spark, Lakehouse
+Experience: 5+ years
+Education: B.E. in Data Engineering

@@ -1,0 +1,6 @@
+resume_22
+Applied ML Scientist
+Summary: Applied ML scientist with model evaluation, TensorFlow, PyTorch, Python automation, and MLOps delivery.
+Skills: Machine Learning, TensorFlow, PyTorch, Python, Data Science
+Experience: 6+ years
+Education: PhD in Computer Science

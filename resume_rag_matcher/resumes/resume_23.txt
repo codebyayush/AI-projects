@@ -1,0 +1,6 @@
+resume_23
+Python Data Engineering Consultant
+Summary: Consultant designing Python and SQL pipelines, Azure analytics, ETL orchestration, and cloud-native reporting platforms.
+Skills: Python, SQL, Azure, ETL, Data Warehousing
+Experience: 5+ years
+Education: B.Tech. in Computer Science

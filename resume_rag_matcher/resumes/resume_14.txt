@@ -1,0 +1,6 @@
+resume_14
+Data Scientist
+Summary: Data scientist performing statistical analysis, pipelines, predictive modeling, and business intelligence support.
+Skills: Python, Statistics, R, Machine Learning, SQL
+Experience: 5+ years
+Education: M.Sc. in Statistics

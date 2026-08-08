@@ -1,0 +1,17 @@
+{
+  "dataset": {
+    "resume_count": 30,
+    "job_count": 6,
+    "index_document_count": 0
+  },
+  "retrieval_accuracy": {
+    "recall_at_5_mean": 0.0,
+    "recall_at_5_by_job": []
+  },
+  "latency": {
+    "seconds_mean": 0.0,
+    "seconds_by_job": []
+  },
+  "jobs": [],
+  "status": "Generated scaffold; runtime evaluation is pending verification in a command shell."
+}

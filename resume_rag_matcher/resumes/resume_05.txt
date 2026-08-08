@@ -1,0 +1,6 @@
+resume_05
+Machine Learning Engineer
+Summary: ML engineer focused on scikit-learn, deep learning, Python deployment, Docker, and model observability.
+Skills: Python, Machine Learning, TensorFlow, PyTorch, Docker
+Experience: 5+ years
+Education: M.Sc. in Data Science

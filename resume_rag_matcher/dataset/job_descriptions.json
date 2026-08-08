@@ -1,0 +1,94 @@
+{
+  "jobs": [
+    {
+      "job_id": "JD-001",
+      "title": "Senior Python Engineer",
+      "description": "Senior Python engineer with machine learning, Azure, and data science experience. Strong Python, SQL, and deployment experience required.",
+      "must_have_skills": ["python", "azure", "machine learning", "sql"],
+      "target_candidates": [
+        "resume_01",
+        "resume_05",
+        "resume_09",
+        "resume_21",
+        "resume_23"
+      ]
+    },
+    {
+      "job_id": "JD-002",
+      "title": "Data Engineer",
+      "description": "Build scalable ETL pipelines using Python, Spark, SQL, and cloud data services. Experience with Azure and data warehousing is a plus.",
+      "must_have_skills": ["python", "sql", "etl", "spark", "azure"],
+      "target_candidates": [
+        "resume_02",
+        "resume_04",
+        "resume_20",
+        "resume_23",
+        "resume_28"
+      ]
+    },
+    {
+      "job_id": "JD-003",
+      "title": "ML Engineer",
+      "description": "Design and deliver machine learning systems with PyTorch, TensorFlow, Docker, and production deployment experience.",
+      "must_have_skills": [
+        "machine learning",
+        "pytorch",
+        "tensorflow",
+        "docker",
+        "python"
+      ],
+      "target_candidates": [
+        "resume_05",
+        "resume_09",
+        "resume_10",
+        "resume_22",
+        "resume_25"
+      ]
+    },
+    {
+      "job_id": "JD-004",
+      "title": "Cloud Platform Engineer",
+      "description": "Operate Kubernetes, Docker, AWS, and Azure based cloud-native systems with automation and observability best practices.",
+      "must_have_skills": ["kubernetes", "docker", "aws", "azure", "cloud"],
+      "target_candidates": [
+        "resume_06",
+        "resume_17",
+        "resume_19",
+        "resume_24",
+        "resume_29"
+      ]
+    },
+    {
+      "job_id": "JD-005",
+      "title": "BI Developer",
+      "description": "Create Power BI and Tableau dashboards, semantic layers, and executive reporting with SQL and Python analytics.",
+      "must_have_skills": ["power bi", "tableau", "sql", "python"],
+      "target_candidates": [
+        "resume_08",
+        "resume_11",
+        "resume_15",
+        "resume_16",
+        "resume_26"
+      ]
+    },
+    {
+      "job_id": "JD-006",
+      "title": "RAG / LLM Engineer",
+      "description": "Develop retrieval augmented generation pipelines using Python, LLMs, LangChain, vector databases, and semantic search infrastructure.",
+      "must_have_skills": [
+        "rag",
+        "llm",
+        "python",
+        "langchain",
+        "vector databases"
+      ],
+      "target_candidates": [
+        "resume_09",
+        "resume_18",
+        "resume_27",
+        "resume_29",
+        "resume_30"
+      ]
+    }
+  ]
+}

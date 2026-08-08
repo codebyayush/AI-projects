@@ -1,0 +1,6 @@
+resume_10
+ML Platform Engineer
+Summary: ML platform engineer operating model training pipelines, PyTorch, TensorFlow, Dockerized deployments, and MLOps tooling.
+Skills: PyTorch, TensorFlow, Docker, Python, MLOps
+Experience: 4+ years
+Education: B.Tech. in Computer Science

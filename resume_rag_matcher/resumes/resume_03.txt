@@ -1,0 +1,6 @@
+resume_03
+Frontend Software Engineer
+Summary: Frontend engineer with React, JavaScript, and API integration experience for enterprise dashboards.
+Skills: JavaScript, React, HTML, CSS, REST APIs
+Experience: 3+ years
+Education: B.Sc. in Computer Science

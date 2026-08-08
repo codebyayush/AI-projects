@@ -1,0 +1,6 @@
+resume_09
+RAG and LLM Engineer
+Summary: RAG specialist building semantic retrieval, vector stores, LangChain workflows, and LLM integration for enterprise search.
+Skills: Python, RAG, LLM, LangChain, Vector Databases, NLP
+Experience: 5+ years
+Education: M.Sc. in Artificial Intelligence

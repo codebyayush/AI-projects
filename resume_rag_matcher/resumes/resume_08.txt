@@ -1,0 +1,6 @@
+resume_08
+BI Developer
+Summary: BI developer translating business requirements into Power BI, Tableau, SQL, and Python analytics deliverables.
+Skills: Power BI, Tableau, SQL, Python, Dashboards
+Experience: 4+ years
+Education: B.Com. in Business Analytics

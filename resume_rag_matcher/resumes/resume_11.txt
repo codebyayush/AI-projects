@@ -1,0 +1,6 @@
+resume_11
+Power BI Developer
+Summary: Power BI analyst creating semantic layers, executive dashboards, SQL models, and business performance reporting.
+Skills: Power BI, SQL, Data Modeling, Dashboards, Python
+Experience: 3+ years
+Education: B.Sc. in Statistics

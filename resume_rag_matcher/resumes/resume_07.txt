@@ -1,0 +1,6 @@
+resume_07
+QA Automation Engineer
+Summary: QA automation engineer with Python, Selenium, CI pipelines, and test strategy design across cloud apps.
+Skills: Python, Selenium, CI/CD, Testing, REST APIs
+Experience: 3+ years
+Education: B.Sc. in Information Systems

@@ -1,0 +1,6 @@
+resume_28
+Python ETL Specialist
+Summary: ETL specialist building Python ingestion jobs, SQL transformations, Spark pipelines, and cloud data flow orchestration.
+Skills: Python, ETL, SQL, Spark, Data Warehousing
+Experience: 5+ years
+Education: B.Tech. in Information Systems

@@ -1,0 +1,6 @@
+resume_18
+Generative AI Developer
+Summary: Generative AI developer with LLM applications, prompt pipelines, retrieval systems, embeddings, and guardrails.
+Skills: LLM, RAG, Python, LangChain, Vector Databases, NLP
+Experience: 3+ years
+Education: M.Sc. in Computer Science

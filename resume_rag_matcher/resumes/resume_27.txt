@@ -1,0 +1,6 @@
+resume_27
+LLM Application Engineer
+Summary: LLM application engineer designing semantic pipelines, vector search, retrieval workflows, and enterprise AI user experiences.
+Skills: LLM, RAG, Python, LangChain, Embeddings, Vector Databases
+Experience: 4+ years
+Education: M.Tech. in AI

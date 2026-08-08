@@ -1,0 +1,6 @@
+resume_17
+Cloud Infrastructure Engineer
+Summary: Cloud infrastructure engineer with Azure, AWS, Kubernetes, Docker, automation, and observability experience.
+Skills: Kubernetes, Docker, AWS, Azure, Cloud, Terraform
+Experience: 4+ years
+Education: B.Tech. in Cloud Computing

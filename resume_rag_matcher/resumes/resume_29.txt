@@ -1,0 +1,6 @@
+resume_29
+Cloud Native Systems Engineer
+Summary: Cloud native systems engineer specializing in Kubernetes platforms, Docker operations, monitoring, Azure, and AWS services.
+Skills: Kubernetes, Docker, AWS, Azure, Observability, Cloud
+Experience: 5+ years
+Education: B.Tech. in Systems Engineering

@@ -1,0 +1,6 @@
+resume_25
+Deep Learning Engineer
+Summary: Deep learning engineer implementing models with TensorFlow, PyTorch, Python, Docker, and deployment pipelines.
+Skills: TensorFlow, PyTorch, Python, Docker, Machine Learning
+Experience: 5+ years
+Education: M.Sc. in Artificial Intelligence

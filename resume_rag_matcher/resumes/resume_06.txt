@@ -1,0 +1,6 @@
+resume_06
+Cloud Platform Engineer
+Summary: Cloud operations specialist with Kubernetes, Docker, Azure, AWS, and infrastructure automation experience.
+Skills: Kubernetes, Docker, AWS, Azure, Cloud
+Experience: 4+ years
+Education: B.E. in Computer Science

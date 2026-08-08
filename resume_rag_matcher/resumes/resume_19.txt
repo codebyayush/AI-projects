@@ -1,0 +1,6 @@
+resume_19
+SRE / Cloud Platform Engineer
+Summary: Site reliability engineer supporting cloud-native systems, Kubernetes, observability dashboards, and resilient deployments.
+Skills: Kubernetes, Docker, AWS, Azure, Monitoring, Cloud
+Experience: 6+ years
+Education: B.Tech. in Computer Science

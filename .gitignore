@@ -1,0 +1,47 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+ 
+# --- Virtual environment ---
+venv/
+.venv/
+env/
+ENV/
+ 
+# --- Testing / coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+ 
+# --- Vector store / generated data ---
+.rag_store/
+test_store/
+*.sqlite3
+*.sqlite
+ 
+# --- Secrets ---
+.env
+.env.*
+*.key
+ 
+# --- Generated reports (regenerate via evaluate.py) ---
+reports/*.json
+ 
+# --- Editor / OS cruft ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ 
+# --- Jupyter ---
+.ipynb_checkpoints/
+notebooks/*.ipynb_checkpoints/

@@ -1,0 +1,6 @@
+resume_01
+Senior Python Engineer
+Summary: Python engineer with 5+ years of experience in ML pipelines, Azure cloud platform, and data science applications.
+Skills: Python, SQL, ML, Azure, Docker
+Experience: 5+ years
+Education: B.Tech in Computer Science

@@ -1,0 +1,6 @@
+resume_21
+Senior Python Developer
+Summary: Senior Python developer delivering API services, ETL automation, data processing, and production-grade Python systems.
+Skills: Python, SQL, APIs, Data Science, Azure
+Experience: 7+ years
+Education: M.Tech. in Computer Science

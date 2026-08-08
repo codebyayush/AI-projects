@@ -1,0 +1,6 @@
+resume_24
+Cloud Automation Engineer
+Summary: Cloud automation engineer with Kubernetes, Docker, AWS, Azure, and operations tooling experience.
+Skills: Kubernetes, Docker, AWS, Azure, Automation, Cloud
+Experience: 4+ years
+Education: B.E. in Computer Science
